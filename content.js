@@ -25,7 +25,7 @@ window.SITE_CONTENT = {
   }
 };
 
-SITE_CONTENT.projects.game.titleEn="Ya Asta! — Microbus Journey";
-SITE_CONTENT.projects.game.descriptionEn="An Egyptian-style microbus driving game. Download for Android and Windows.";
-SITE_CONTENT.projects.wallpapers.titleEn="Khalfiyati";
-SITE_CONTENT.projects.wallpapers.descriptionEn="A curated collection of nature and anime wallpapers. Find your scene and download it.";
+SITE_CONTENT.projects.game.titleEn = "Ya Asta! — Microbus Journey";
+SITE_CONTENT.projects.game.descriptionEn = "An Egyptian-style microbus driving game. Download for Android and Windows.";
+SITE_CONTENT.projects.wallpapers.titleEn = "Khalfiyati";
+SITE_CONTENT.projects.wallpapers.descriptionEn = "A curated collection of nature and anime wallpapers. Find your scene and download it.";
