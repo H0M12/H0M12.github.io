@@ -92,7 +92,7 @@ body.silver{
    Base
    ============================================================ */
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:110px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:110px;-webkit-text-size-adjust:100%;overflow-x:clip}
 body{
   margin:0;
   min-height:100svh;
@@ -1332,4 +1332,4 @@ html[lang="en"] .hero h1{font-size:clamp(2.6rem,6.4vw,5.6rem);letter-spacing:-.0
   .intro{display:none !important}
   .hero h1 .line>span{animation:none}
   .reveal-ready .project-card .project-body>*,.reveal-ready .project-card .project-media,.reveal-ready .chips li{opacity:1;transform:none}
-}
+     }
